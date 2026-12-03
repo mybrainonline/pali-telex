@@ -1,7 +1,62 @@
 <?xml version="1.0" encoding="utf-8"?>
-<KeymanDeveloperProject>
+<Package>
+  <System>
+    <KeymanDeveloperVersion>17.0.0.0</KeymanDeveloperVersion>
+    <FileVersion>7.0</FileVersion>
+  </System>
   <Options>
-    <Version>2.0</Version>
-    <CompilerWarningsAsErrors>False</CompilerWarningsAsErrors>
+    <ExecuteProgram></ExecuteProgram>
+    <ReadMeFile>readme.htm</ReadMeFile>
+    <MSIFileName></MSIFileName>
+    <MSIOptions></MSIOptions>
+    <FollowKeyboardVersion/>
   </Options>
-</KeymanDeveloperProject>
+  <StartMenu>
+    <Folder></Folder>
+    <Items/>
+  </StartMenu>
+  <Info>
+    <Name URL="">Pāḷi Smart Telex</Name>
+    <Copyright URL="">© 2026 Pāḷi Smart Keyboard</Copyright>
+    <Author URL="">Pāḷi Smart Keyboard</Author>
+    <Description URL="">Pali Smart Telex keyboard with suffix z, Velthuis, touch layout, and Sutta expander.</Description>
+    <Version URL="">1.0</Version>
+  </Info>
+  <Files>
+    <File>
+      <Name>../build/pali_telex.js</Name>
+      <Description>Keyboard Pāḷi Smart Telex (Mobile/Web)</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.js</FileType>
+    </File>
+    <File>
+      <Name>../build/pali_telex.kmx</Name>
+      <Description>Keyboard Pāḷi Smart Telex (Desktop)</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.kmx</FileType>
+    </File>
+    <File>
+      <Name>welcome.htm</Name>
+      <Description>Welcome</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.htm</FileType>
+    </File>
+    <File>
+      <Name>readme.htm</Name>
+      <Description>Readme</Description>
+      <CopyLocation>0</CopyLocation>
+      <FileType>.htm</FileType>
+    </File>
+  </Files>
+  <Keyboards>
+    <Keyboard>
+      <Name>Pāḷi Smart Telex</Name>
+      <ID>pali_telex</ID>
+      <Version>1.0</Version>
+      <Languages>
+        <Language ID="pi">Pali</Language>
+      </Languages>
+    </Keyboard>
+  </Keyboards>
+  <Strings/>
+</Package>
