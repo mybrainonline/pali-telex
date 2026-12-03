@@ -1,0 +1,178 @@
+c ==============================================================================
+c Pāḷi Smart Telex & Sutta Expander for Keyman (Android / Desktop)
+c - Không xung đột phụ âm kép tiếng Pāḷi (sutta, dhamma, buddha, magga, citta)
+c - Hỗ trợ 2 kiểu gõ song song:
+c     1) Hậu tố 'z' siêu nhanh trên điện thoại (không cần chuyển bảng ký tự):
+c        az/aa -> ā | iz/ii -> ī | uz/uu -> ū
+c        tz -> ṭ | dz -> ḍ | nz -> ṇ | lz -> ḷ | mz -> ṃ | gz -> ṅ | yz -> ñ
+c     2) Chuẩn học thuật Velthuis:
+c        aa -> ā | ii -> ī | uu -> ū | .t -> ṭ | .d -> ḍ | .n -> ṇ | .l -> ḷ
+c        .m -> ṃ | ~n -> ñ | "n -> ṅ
+c - Gõ tắt nguyên bài kinh không giới hạn độ dài (gõ phím tắt + dấu Cách)
+c ==============================================================================
+
+store(&VERSION) '15.0'
+store(&NAME) 'Pāḷi Smart Telex'
+store(&COPYRIGHT) '© 2026 Pāḷi Smart Keyboard'
+store(&KEYBOARDVERSION) '1.0'
+store(&TARGETS) 'any'
+store(&LAYOUTFILE) 'pali_telex.keyman-touch-layout'
+store(&MESSAGE) 'Bộ gõ tiếng Pāḷi thông minh (Hậu tố z + Velthuis + Gõ tắt nguyên bài kinh).'
+
+begin Unicode > use(main)
+
+group(main) using keys
+
+c ------------------------------------------------------------------------------
+c 1. NGUYÊN ÂM DÀI (aa/az -> ā, ii/iz -> ī, uu/uz -> ū) + Thoát dấu (āa -> aa)
+c ------------------------------------------------------------------------------
+'a' + 'a' > 'ā'
+'A' + 'a' > 'Ā'
+'A' + 'A' > 'Ā'
+'ā' + 'a' > 'aa'
+'Ā' + 'a' > 'Aa'
+'Ā' + 'A' > 'AA'
+
+'i' + 'i' > 'ī'
+'I' + 'i' > 'Ī'
+'I' + 'I' > 'Ī'
+'ī' + 'i' > 'ii'
+'Ī' + 'i' > 'Ii'
+'Ī' + 'I' > 'II'
+
+'u' + 'u' > 'ū'
+'U' + 'u' > 'Ū'
+'U' + 'U' > 'Ū'
+'ū' + 'u' > 'uu'
+'Ū' + 'u' > 'Uu'
+'Ū' + 'U' > 'UU'
+
+c Hậu tố 'z' cho nguyên âm dài
+'a' + 'z' > 'ā'
+'A' + 'z' > 'Ā'
+'A' + 'Z' > 'Ā'
+'i' + 'z' > 'ī'
+'I' + 'z' > 'Ī'
+'I' + 'Z' > 'Ī'
+'u' + 'z' > 'ū'
+'U' + 'z' > 'Ū'
+'U' + 'Z' > 'Ū'
+
+c ------------------------------------------------------------------------------
+c 2. PHỤ ÂM CÓ DẤU PHỤ — KIỂU HẬU TỐ 'z' (Nhanh nhất trên di động)
+c ------------------------------------------------------------------------------
+'t' + 'z' > 'ṭ'
+'T' + 'z' > 'Ṭ'
+'T' + 'Z' > 'Ṭ'
+
+'d' + 'z' > 'ḍ'
+'D' + 'z' > 'Ḍ'
+'D' + 'Z' > 'Ḍ'
+
+'n' + 'z' > 'ṇ'
+'N' + 'z' > 'Ṇ'
+'N' + 'Z' > 'Ṇ'
+
+'l' + 'z' > 'ḷ'
+'L' + 'z' > 'Ḷ'
+'L' + 'Z' > 'Ḷ'
+
+'m' + 'z' > 'ṃ'
+'M' + 'z' > 'Ṃ'
+'M' + 'Z' > 'Ṃ'
+
+'g' + 'z' > 'ṅ'
+'G' + 'z' > 'Ṅ'
+'G' + 'Z' > 'Ṅ'
+
+'y' + 'z' > 'ñ'
+'Y' + 'z' > 'Ñ'
+'Y' + 'Z' > 'Ñ'
+
+c ------------------------------------------------------------------------------
+c 3. PHỤ ÂM CÓ DẤU PHỤ — CHUẨN VELTHUIS (.t, .d, .n, .l, .m, ~n, "n)
+c ------------------------------------------------------------------------------
+'.' + 't' > 'ṭ'
+'.' + 'T' > 'Ṭ'
+'.' + 'd' > 'ḍ'
+'.' + 'D' > 'Ḍ'
+'.' + 'n' > 'ṇ'
+'.' + 'N' > 'Ṇ'
+'.' + 'l' > 'ḷ'
+'.' + 'L' > 'Ḷ'
+'.' + 'm' > 'ṃ'
+'.' + 'M' > 'Ṃ'
+'~' + 'n' > 'ñ'
+'~' + 'N' > 'Ñ'
+'"' + 'n' > 'ṅ'
+'"' + 'N' > 'Ṅ'
+
+c ------------------------------------------------------------------------------
+c 4. GÕ TẮT NGUYÊN BÀI KINH & CÂU PĀḶI (Gõ phím tắt + phím Cách [Space])
+c    Không bị giới hạn 48 ký tự như Gboard! Hỗ trợ cả 'z...' và 'Z...'.
+c ------------------------------------------------------------------------------
+
+c Lễ kính Tam Bảo
+'znamo' + ' ' > 'Namo tassa bhagavato arahato sammāsambuddhassa. '
+'Znamo' + ' ' > 'Namo tassa bhagavato arahato sammāsambuddhassa. '
+
+c Tam Quy (trọn bộ 3 câu trong 1 lần gõ!)
+'ztamquy' + ' ' > 'Buddhaṃ saraṇaṃ gacchāmi. Dhammaṃ saraṇaṃ gacchāmi. Saṅghaṃ saraṇaṃ gacchāmi. '
+'Ztamquy' + ' ' > 'Buddhaṃ saraṇaṃ gacchāmi. Dhammaṃ saraṇaṃ gacchāmi. Saṅghaṃ saraṇaṃ gacchāmi. '
+
+'ztq1' + ' ' > 'Buddhaṃ saraṇaṃ gacchāmi. '
+'Ztq1' + ' ' > 'Buddhaṃ saraṇaṃ gacchāmi. '
+'ztq2' + ' ' > 'Dhammaṃ saraṇaṃ gacchāmi. '
+'Ztq2' + ' ' > 'Dhammaṃ saraṇaṃ gacchāmi. '
+'ztq3' + ' ' > 'Saṅghaṃ saraṇaṃ gacchāmi. '
+'Ztq3' + ' ' > 'Saṅghaṃ saraṇaṃ gacchāmi. '
+
+c Ân Đức Tam Bảo (trọn bài!)
+'zitipiso' + ' ' > 'Iti pi so bhagavā arahaṃ sammāsambuddho vijjācaraṇasampanno sugato lokavidū anuttaro purisadammasārathi satthā devamanussānaṃ buddho bhagavā ti. '
+'Zitipiso' + ' ' > 'Iti pi so bhagavā arahaṃ sammāsambuddho vijjācaraṇasampanno sugato lokavidū anuttaro purisadammasārathi satthā devamanussānaṃ buddho bhagavā ti. '
+
+'zsvak' + ' ' > 'Svākkhāto bhagavatā dhammo sandiṭṭhiko akāliko ehipassiko opaneyyiko paccattaṃ veditabbo viññūhī ti. '
+'Zsvak' + ' ' > 'Svākkhāto bhagavatā dhammo sandiṭṭhiko akāliko ehipassiko opaneyyiko paccattaṃ veditabbo viññūhī ti. '
+
+'zsupa' + ' ' > 'Suppaṭipanno bhagavato sāvakasaṅgho ujuppaṭipanno bhagavato sāvakasaṅgho ñāyappaṭipanno bhagavato sāvakasaṅgho sāmīcippaṭipanno bhagavato sāvakasaṅgho. '
+'Zsupa' + ' ' > 'Suppaṭipanno bhagavato sāvakasaṅgho ujuppaṭipanno bhagavato sāvakasaṅgho ñāyappaṭipanno bhagavato sāvakasaṅgho sāmīcippaṭipanno bhagavato sāvakasaṅgho. '
+
+c Ngũ Giới (đủ 5 điều nguyên vẹn)
+'zg1' + ' ' > 'Pāṇātipātā veramaṇī sikkhāpadaṃ samādiyāmi. '
+'Zg1' + ' ' > 'Pāṇātipātā veramaṇī sikkhāpadaṃ samādiyāmi. '
+'zg2' + ' ' > 'Adinnādānā veramaṇī sikkhāpadaṃ samādiyāmi. '
+'Zg2' + ' ' > 'Adinnādānā veramaṇī sikkhāpadaṃ samādiyāmi. '
+'zg3' + ' ' > 'Kāmesu micchācārā veramaṇī sikkhāpadaṃ samādiyāmi. '
+'Zg3' + ' ' > 'Kāmesu micchācārā veramaṇī sikkhāpadaṃ samādiyāmi. '
+'zg4' + ' ' > 'Musāvādā veramaṇī sikkhāpadaṃ samādiyāmi. '
+'Zg4' + ' ' > 'Musāvādā veramaṇī sikkhāpadaṃ samādiyāmi. '
+'zg5' + ' ' > 'Surāmerayamajjapamādaṭṭhānā veramaṇī sikkhāpadaṃ samādiyāmi. '
+'Zg5' + ' ' > 'Surāmerayamajjapamādaṭṭhānā veramaṇī sikkhāpadaṃ samādiyāmi. '
+
+c Tâm Từ, Chúc Phúc & Hồi Hướng
+'zsadhu' + ' ' > 'Sādhu! Sādhu! Sādhu! '
+'Zsadhu' + ' ' > 'Sādhu! Sādhu! Sādhu! '
+'zsabbe' + ' ' > 'Sabbe sattā sukhitā hontu. '
+'Zsabbe' + ' ' > 'Sabbe sattā sukhitā hontu. '
+'zmetta' + ' ' > 'Sabbe sattā averā hontu, abyāpajjhā hontu, anīghā hontu, sukhī attānaṃ pariharantu. '
+'Zmetta' + ' ' > 'Sabbe sattā averā hontu, abyāpajjhā hontu, anīghā hontu, sukhī attānaṃ pariharantu. '
+'zbhavatu' + ' ' > 'Bhavatu sabbamaṅgalaṃ. '
+'Zbhavatu' + ' ' > 'Bhavatu sabbamaṅgalaṃ. '
+'zhoihuong' + ' ' > 'Idaṃ me puññaṃ nibbānassa paccayo hotu. '
+'Zhoihuong' + ' ' > 'Idaṃ me puññaṃ nibbānassa paccayo hotu. '
+
+c Pháp Cú, Tam Pháp Ấn & Duyên Khởi
+'zmano' + ' ' > 'Manopubbaṅgamā dhammā, manoseṭṭhā manomayā. '
+'Zmano' + ' ' > 'Manopubbaṅgamā dhammā, manoseṭṭhā manomayā. '
+'znahi' + ' ' > 'Na hi verena verāni, sammantīdha kudācanaṃ; averena ca sammanti, esa dhammo sanantano. '
+'Znahi' + ' ' > 'Na hi verena verāni, sammantīdha kudācanaṃ; averena ca sammanti, esa dhammo sanantano. '
+'zsabbapapa' + ' ' > 'Sabbapāpassa akaraṇaṃ, kusalassa upasampadā, sacittapariyodapanaṃ, etaṃ buddhāna sāsanaṃ. '
+'Zsabbapapa' + ' ' > 'Sabbapāpassa akaraṇaṃ, kusalassa upasampadā, sacittapariyodapanaṃ, etaṃ buddhāna sāsanaṃ. '
+'zanicca' + ' ' > 'Sabbe saṅkhārā aniccā ti. '
+'Zanicca' + ' ' > 'Sabbe saṅkhārā aniccā ti. '
+'zdukkha' + ' ' > 'Sabbe saṅkhārā dukkhā ti. '
+'Zdukkha' + ' ' > 'Sabbe saṅkhārā dukkhā ti. '
+'zanatta' + ' ' > 'Sabbe dhammā anattā ti. '
+'Zanatta' + ' ' > 'Sabbe dhammā anattā ti. '
+'zduyenkhoi' + ' ' > 'Imasmiṃ sati idaṃ hoti, imassuppādā idaṃ uppajjati; imasmiṃ asati idaṃ na hoti, imassa nirodhā idaṃ nirujjhati. '
+'Zduyenkhoi' + ' ' > 'Imasmiṃ sati idaṃ hoti, imassuppādā idaṃ uppajjati; imasmiṃ asati idaṃ na hoti, imassa nirodhā idaṃ nirujjhati. '
