@@ -19,6 +19,7 @@
     <Name URL="">Pāḷi Smart Telex</Name>
     <Copyright URL="">© 2026 Pāḷi Smart Keyboard</Copyright>
     <Author URL="">Pāḷi Smart Keyboard</Author>
+    <Description URL="">Pali Smart Telex keyboard with suffix z, Velthuis, touch layout, and Sutta expander.</Description>
     <Version URL="">1.0</Version>
   </Info>
   <Files>
@@ -53,7 +54,7 @@
       <ID>pali_telex</ID>
       <Version>1.0</Version>
       <Languages>
-        <Language ID="pi-Latn">Pali (Latin)</Language>
+        <Language ID="pi">Pali</Language>
       </Languages>
     </Keyboard>
   </Keyboards>

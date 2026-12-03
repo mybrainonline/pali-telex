@@ -111,12 +111,9 @@ c ------------------------------------------------------------------------------
 c 4. GÕ TẮT NGUYÊN BÀI KINH & CÂU PĀḶI (Gõ phím tắt + phím Cách [Space])
 c    Không bị giới hạn 48 ký tự như Gboard! Hỗ trợ cả 'z...' và 'Z...'.
 c ------------------------------------------------------------------------------
-
-c Lễ kính Tam Bảo
 'znamo' + ' ' > 'Namo tassa bhagavato arahato sammāsambuddhassa. '
 'Znamo' + ' ' > 'Namo tassa bhagavato arahato sammāsambuddhassa. '
 
-c Tam Quy (trọn bộ 3 câu trong 1 lần gõ!)
 'ztamquy' + ' ' > 'Buddhaṃ saraṇaṃ gacchāmi. Dhammaṃ saraṇaṃ gacchāmi. Saṅghaṃ saraṇaṃ gacchāmi. '
 'Ztamquy' + ' ' > 'Buddhaṃ saraṇaṃ gacchāmi. Dhammaṃ saraṇaṃ gacchāmi. Saṅghaṃ saraṇaṃ gacchāmi. '
 
@@ -127,7 +124,6 @@ c Tam Quy (trọn bộ 3 câu trong 1 lần gõ!)
 'ztq3' + ' ' > 'Saṅghaṃ saraṇaṃ gacchāmi. '
 'Ztq3' + ' ' > 'Saṅghaṃ saraṇaṃ gacchāmi. '
 
-c Ân Đức Tam Bảo (trọn bài!)
 'zitipiso' + ' ' > 'Iti pi so bhagavā arahaṃ sammāsambuddho vijjācaraṇasampanno sugato lokavidū anuttaro purisadammasārathi satthā devamanussānaṃ buddho bhagavā ti. '
 'Zitipiso' + ' ' > 'Iti pi so bhagavā arahaṃ sammāsambuddho vijjācaraṇasampanno sugato lokavidū anuttaro purisadammasārathi satthā devamanussānaṃ buddho bhagavā ti. '
 
@@ -137,7 +133,6 @@ c Ân Đức Tam Bảo (trọn bài!)
 'zsupa' + ' ' > 'Suppaṭipanno bhagavato sāvakasaṅgho ujuppaṭipanno bhagavato sāvakasaṅgho ñāyappaṭipanno bhagavato sāvakasaṅgho sāmīcippaṭipanno bhagavato sāvakasaṅgho. '
 'Zsupa' + ' ' > 'Suppaṭipanno bhagavato sāvakasaṅgho ujuppaṭipanno bhagavato sāvakasaṅgho ñāyappaṭipanno bhagavato sāvakasaṅgho sāmīcippaṭipanno bhagavato sāvakasaṅgho. '
 
-c Ngũ Giới (đủ 5 điều nguyên vẹn)
 'zg1' + ' ' > 'Pāṇātipātā veramaṇī sikkhāpadaṃ samādiyāmi. '
 'Zg1' + ' ' > 'Pāṇātipātā veramaṇī sikkhāpadaṃ samādiyāmi. '
 'zg2' + ' ' > 'Adinnādānā veramaṇī sikkhāpadaṃ samādiyāmi. '
@@ -149,7 +144,6 @@ c Ngũ Giới (đủ 5 điều nguyên vẹn)
 'zg5' + ' ' > 'Surāmerayamajjapamādaṭṭhānā veramaṇī sikkhāpadaṃ samādiyāmi. '
 'Zg5' + ' ' > 'Surāmerayamajjapamādaṭṭhānā veramaṇī sikkhāpadaṃ samādiyāmi. '
 
-c Tâm Từ, Chúc Phúc & Hồi Hướng
 'zsadhu' + ' ' > 'Sādhu! Sādhu! Sādhu! '
 'Zsadhu' + ' ' > 'Sādhu! Sādhu! Sādhu! '
 'zsabbe' + ' ' > 'Sabbe sattā sukhitā hontu. '
@@ -161,7 +155,6 @@ c Tâm Từ, Chúc Phúc & Hồi Hướng
 'zhoihuong' + ' ' > 'Idaṃ me puññaṃ nibbānassa paccayo hotu. '
 'Zhoihuong' + ' ' > 'Idaṃ me puññaṃ nibbānassa paccayo hotu. '
 
-c Pháp Cú, Tam Pháp Ấn & Duyên Khởi
 'zmano' + ' ' > 'Manopubbaṅgamā dhammā, manoseṭṭhā manomayā. '
 'Zmano' + ' ' > 'Manopubbaṅgamā dhammā, manoseṭṭhā manomayā. '
 'znahi' + ' ' > 'Na hi verena verāni, sammantīdha kudācanaṃ; averena ca sammanti, esa dhammo sanantano. '
