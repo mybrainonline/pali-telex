@@ -1,0 +1,30 @@
+name: Build Keyman Pali Keyboard (.kmp)
+
+on:
+  push:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Install Keyman Compiler (kmc)
+        run: npm install -g @keymanapp/kmc
+
+      - name: Build Keyman Project
+        run: kmc build .
+
+      - name: Upload .kmp Package
+        uses: actions/upload-artifact@v4
+        with:
+          name: pali_telex_kmp
+          path: build/*.kmp
